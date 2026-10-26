@@ -1,13 +1,13 @@
 {
   "name": "liberusoftware/module-genealogy-places",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "type": "liberu-module",
   "description": "Liberu genealogy-places module.",
   "license": "MIT",
   "require": {
     "php": "^8.5",
-    "illuminate/database": "^13.0",
-    "illuminate/support": "^13.0",
+    "illuminate/database": "^13.38.0",
+    "illuminate/support": "^13.38.0",
     "liberusoftware/module-genealogy-core": "^1.0"
   },
   "autoload": {
@@ -22,7 +22,7 @@
   },
   "require-dev": {
     "liberusoftware/package-testbench": "^1.5",
-    "pestphp/pest": "^5.0"
+    "pestphp/pest": "^5.3.3"
   },
   "scripts": {
     "test": "pest"
